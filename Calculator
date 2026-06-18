@@ -1,0 +1,15 @@
+num1 = int(input("Give a num1:"))
+num2 = int(input("Give a num2:"))
+
+op = input("Give operator:")  #op=operator
+# Perform calculation
+if op=="+":
+    print(f"add:{num1+num2}")
+elif op=="-":
+    print(f"sub:{num1-num2}")
+elif op=="*":
+    print(f"mul:{num1*num2}")
+elif op=="/":
+    print(f"div:{num1/num2}")
+else:
+    print("Invalid Operator")
